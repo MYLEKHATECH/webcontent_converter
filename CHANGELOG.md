@@ -1,3 +1,7 @@
+## Unreleased
+
+- fix(android): builds on Gradle 9 / AGP 9 / Kotlin 2.4: `mavenCentral()` replaces `jcenter()` (removed in Gradle 9), and `kotlin { compilerOptions }` replaces `kotlinOptions`. AGP 8 apps still build.
+
 ## 0.0.16
 
 - feat: added Swift Package Manager support for iOS and macOS, alongside the existing CocoaPods support (both are required by Flutter's current plugin policy). Verified on the example app: `FlutterGeneratedPluginSwiftPackage` genuinely lists this plugin as a dependency, and the full integration test suite passes via both CocoaPods and SPM on iOS Simulator and macOS, including a real round-trip proving a never-migrated (CocoaPods-only) consumer still works unaffected.
